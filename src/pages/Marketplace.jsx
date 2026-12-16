@@ -1,12 +1,20 @@
-import { useState } from "react";
+import { useState, useEffect } from "react";
 import QrVerifier from "../components/QrVerifier";
 import { VLE_HUBS } from "../data/agriData";
 
-export default function Marketplace({ products, onPlaceOrder }) {
+export default function Marketplace({ products, onPlaceOrder, userProfile }) {
   const [category, setCategory] = useState("All");
   const [selectedHub, setSelectedHub] = useState(VLE_HUBS[0].name);
-  const [farmerName, setFarmerName] = useState("Arjun Murmu");
+  const [farmerName, setFarmerName] = useState(userProfile?.name || "Arjun Murmu");
   const [toast, setToast] = useState("");
+
+  useEffect(() => {
+    if (userProfile?.name) setFarmerName(userProfile.name);
+    if (userProfile?.village) {
+      const matchedHub = VLE_HUBS.find((h) => h.village === userProfile.village);
+      if (matchedHub) setSelectedHub(matchedHub.name);
+    }
+  }, [userProfile]);
 
   const filtered = category === "All"
     ? products

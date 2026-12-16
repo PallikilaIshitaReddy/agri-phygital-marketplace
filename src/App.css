@@ -66,3 +66,68 @@ input, select { padding: 0.6rem 0.75rem; border: 1px solid #cbd5e1; border-radiu
 .data-table { width: 100%; border-collapse: collapse; font-size: 0.9rem; overflow-x: auto; display: block; }
 .data-table th, .data-table td { text-align: left; padding: 0.65rem; border-bottom: 1px solid var(--border); }
 .toast { background: #1e293b; color: white; padding: 0.75rem 1rem; border-radius: 8px; margin-bottom: 1rem; }
+/* Landing & Onboarding Styles */
+.user-chip {
+  background: rgba(255, 255, 255, 0.14);
+  padding: 0.35rem 0.75rem;
+  border-radius: 999px;
+  font-size: 0.82rem;
+  color: #dcfce7;
+}
+
+.landing-wrapper { max-width: 1120px; margin: 0 auto; padding: 1.5rem; }
+
+.landing-hero {
+  background: linear-gradient(135deg, #052e16 0%, #14532d 55%, #15803d 100%);
+  color: white;
+  padding: 2.75rem 2.25rem;
+  border-radius: 16px;
+  margin-bottom: 1.75rem;
+}
+.landing-badge {
+  display: inline-flex; align-items: center; gap: 0.4rem;
+  background: rgba(255, 255, 255, 0.14); color: #bbf7d0;
+  padding: 0.35rem 0.85rem; border-radius: 999px; font-size: 0.82rem; font-weight: 600;
+  margin-bottom: 1rem;
+}
+.landing-hero h1 { font-size: 2.15rem; line-height: 1.2; margin: 0 0 0.85rem; max-width: 760px; }
+.landing-subtitle { font-size: 1.05rem; opacity: 0.92; max-width: 680px; margin: 0 0 1.75rem; line-height: 1.55; }
+
+.landing-metrics {
+  display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+  gap: 1rem; padding-top: 1.25rem; border-top: 1px solid rgba(255,255,255,0.18);
+}
+.landing-metrics strong { display: block; font-size: 1.05rem; color: #86efac; }
+.landing-metrics span { font-size: 0.85rem; opacity: 0.88; }
+
+.onboarding-box { padding: 1.75rem; border: 2px solid #bbf7d0; }
+.onboarding-header h2 { margin: 0 0 0.25rem; color: var(--green-dark); }
+
+.role-grid {
+  display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 1rem; margin: 1.25rem 0;
+}
+.role-card {
+  text-align: left; background: #f8fafc; border: 2px solid var(--border);
+  border-radius: 12px; padding: 1.15rem; cursor: pointer; transition: all 0.15s ease;
+}
+.role-card:hover { border-color: #86efac; }
+.role-card.active { background: #f0fdf4; border-color: var(--green-main); box-shadow: 0 4px 12px rgba(22, 163, 74, 0.12); }
+.role-top { display: flex; justify-content: space-between; align-items: center; color: var(--green-dark); margin-bottom: 0.5rem; }
+.role-card h3 { margin: 0 0 0.35rem; font-size: 1.05rem; color: var(--text); }
+.role-card p { margin: 0; font-size: 0.86rem; color: var(--muted); line-height: 1.4; }
+
+.onboarding-inputs {
+  display: flex; gap: 1rem; align-items: flex-end; flex-wrap: wrap;
+  padding-top: 0.75rem; border-top: 1px solid var(--border);
+}
+.field-group { display: flex; flex-direction: column; gap: 0.35rem; flex: 1; min-width: 200px; }
+.field-group label { font-size: 0.85rem; font-weight: 600; color: var(--muted); }
+.launch-btn { display: inline-flex; align-items: center; gap: 0.5rem; padding: 0.7rem 1.4rem; font-size: 1rem; }
+
+.how-it-works { margin-top: 2rem; }
+.how-it-works h2 { color: var(--green-dark); margin-bottom: 1rem; }
+.steps-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 1.25rem; }
+.step-icon { color: var(--green-main); margin-bottom: 0.65rem; }
+.step-card h3 { margin: 0 0 0.4rem; font-size: 1.05rem; }
+.step-card p { margin: 0; font-size: 0.9rem; color: var(--muted); line-height: 1.45; }
